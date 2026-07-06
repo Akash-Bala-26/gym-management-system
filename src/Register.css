@@ -1,0 +1,172 @@
+/* ===================================
+   REGISTER PAGE
+=================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+.register-form{
+
+    width:1100px;
+    max-width:95%;
+
+    margin:30px auto;
+
+    background-image:url("./assets/gym2.png");
+    background-size:cover;
+    background-position:center;
+
+    border-radius:15px;
+
+    padding:35px;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-start;
+
+    color:white;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.35);
+
+}
+
+.register-form h2{
+
+    width:100%;
+    text-align:center;
+    margin-bottom:20px;
+
+    font-size:30px;
+
+    font-family:Arial, Helvetica, sans-serif;
+
+}
+
+.register-form form{
+
+    width:40%;
+
+    display:flex;
+    flex-direction:column;
+
+    gap:15px;
+
+}
+/* ===================================
+   INPUTS
+=================================== */
+
+.register-form input,
+.register-form select{
+
+    width:100%;
+
+    padding:12px 15px;
+
+    border:none;
+
+    border-radius:8px;
+
+    outline:none;
+
+    font-size:15px;
+
+    background:rgba(255,255,255,.92);
+
+    color:#222;
+
+    transition:.3s;
+
+}
+
+.register-form input:focus,
+.register-form select:focus{
+
+    box-shadow:0 0 10px rgba(229,9,20,.6);
+
+}
+
+/* ===================================
+   RADIO BUTTON
+=================================== */
+
+.register-form label{
+
+    margin-right:20px;
+
+    font-size:15px;
+
+    font-weight:500;
+
+    cursor:pointer;
+
+}
+
+.register-form input[type="radio"]{
+
+    margin-right:6px;
+
+    accent-color:#e50914;
+
+}
+
+/* ===================================
+   BUTTON
+=================================== */
+
+.register-form button{
+
+    width:170px;
+
+    height:45px;
+
+    border:none;
+
+    border-radius:8px;
+
+    background:#e50914;
+
+    color:white;
+
+    font-size:16px;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.register-form button:hover{
+
+    background:white;
+
+    color:#e50914;
+
+}
+
+/* ===================================
+   BACK BUTTON
+=================================== */
+
+.register-form div{
+
+    margin-top:20px;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.register-form div:hover{
+
+    color:#ff4d4d;
+
+}

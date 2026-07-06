@@ -1,0 +1,169 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  overflow: hidden;
+  font-family: sans-serif;
+}
+
+/* === MAIN CONTAINER === */
+.onu {
+  height: 100vh;
+  width: 100%;
+  background: url(./assets/news.png) no-repeat center center / cover;
+  color: white;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+/* === TOP LOGO === */
+.two {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-left: 340px;
+  margin-top: 20px;
+}
+
+.two h3 {
+  font-size: 1.4rem;
+  font-weight: 600;
+}
+
+/* === TEXT SECTION === */
+.one {
+  margin-left: 380px;
+  margin-top: 150px;
+  max-width: 500px;
+}
+
+.one h1 {
+  font-size: 3rem;
+  margin-bottom: 10px;
+}
+
+.soo {
+  margin-top: -5px;
+  font-size: 1.2rem;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.poo {
+  margin-top: 20px;
+  font-style: italic;
+  color: rgba(255, 255, 255, 0.7);
+  line-height: 1.6;
+}
+
+/* === BUTTON === */
+.btnn {
+  width: 150px;
+  height: 45px;
+  background-color: red;
+  color: white;
+  border-radius: 25px;
+  border: none;
+  margin-top: 25px;
+  font-weight: bold;
+  font-size: 1rem;
+}
+
+.btnn:hover {
+  background-color: white;
+  color: red;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* === SOCIAL ICONS (ALWAYS CENTERED) === */
+.icons {
+  display: flex;
+  justify-content: center; /* always center horizontally */
+  align-items: center;
+  gap: 25px;
+  color: pink;
+  margin-top: auto; /* pushes to bottom naturally */
+  margin-bottom: 40px;
+  width: 100%;
+}
+
+.icons:hover {
+  color: white;
+}
+
+/* === 📱 RESPONSIVE DESIGN === */
+@media (max-width: 900px) {
+  .two {
+    margin-left: 50px;
+    margin-top: 20px;
+  }
+
+  .one {
+    margin-left: 60px;
+    margin-top: 100px;
+    max-width: 80%;
+  }
+}
+
+@media (max-width: 600px) {
+  .onu {
+    padding: 15px;
+  }
+
+  .two {
+    margin-left: 30px;
+  }
+
+  .one {
+    margin-left: 30px;
+    margin-top: 80px;
+  }
+
+  .one h1 {
+    font-size: 2.2rem;
+  }
+
+  .soo {
+    font-size: 1rem;
+  }
+
+  .poo {
+    font-size: 0.95rem;
+  }
+
+  .btnn {
+    width: 130px;
+    height: 40px;
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 400px) {
+  .two {
+    margin-left: 20px;
+  }
+
+  .one {
+    margin-left: 20px;
+    margin-top: 70px;
+  }
+
+  .one h1 {
+    font-size: 1.8rem;
+  }
+
+  .soo {
+    font-size: 0.9rem;
+  }
+
+  .poo {
+    font-size: 0.85rem;
+  }
+
+  .btnn {
+    width: 120px;
+    height: 36px;
+  }
+}
